@@ -27,11 +27,19 @@
 </tr>
 </table>
 
-### Richology 青少年 AI 时代成长图谱
-
-“学生能用 AI 搭一个网页”和“学生能判断这个网页解决了谁的问题”，是两种需要分别观察的能力。我把这些能力、它们之间的联系，以及可以用来判断进步的作品证据，整理成一套开放数据。老师可以用它设计项目，开发者可以用同一份数据构建课程工具。图谱网站用 Astro、TypeScript 和 Three.js 把这些关系画了出来。
-
-[看能力图谱](https://itsnot.school/) · [读数据与方法](https://github.com/Richology/youth-ai-growth-graph)
+<table>
+<tr>
+<td width="56%" align="center" valign="middle">
+<a href="https://itsnot.school/"><img src="assets/growth-map.jpg" alt="成长图谱的山岛视图，展示 AI 技能化、商业化、职业化与社会化四个能力领域"></a>
+</td>
+<td width="44%" valign="middle">
+<h3><a href="https://github.com/Richology/youth-ai-growth-graph">Richology 青少年 AI 时代成长图谱</a></h3>
+<p><strong>学生做出了一个产品，怎样看见他在过程中学会了什么？</strong></p>
+<p>沿着图谱探索 AI 技能化、商业化、职业化与社会化四个领域。老师可以根据能力之间的联系设计项目，再用学生的作品和用户反馈观察成长。</p>
+<p><a href="https://itsnot.school/"><strong>体验成长图谱 ↗</strong></a> · <a href="https://github.com/Richology/youth-ai-growth-graph">查看数据与方法</a></p>
+</td>
+</tr>
+</table>
 
 ### 星港 · StarHarbor
 
