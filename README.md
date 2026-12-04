@@ -4,8 +4,6 @@
 
 [![个人主页 richology.cn](https://img.shields.io/badge/主页-richology.cn-2563eb?style=for-the-badge)](https://richology.cn/)　![微信](https://img.shields.io/badge/微信-07C160?style=for-the-badge&logo=wechat&logoColor=white) <code>A11BERICH</code>
 
-我做了书跃，帮读者把书里的观点带进自己的决策。我也在做一张青少年 AI 成长图谱，研究一个和写代码同样让我着迷的问题：当一个学生交出能用的产品，我们怎样看见他在过程中学会了什么？
-
 [体验书跃 ↗](https://www.bookleap.cn/workspace)　·　[探索成长图谱 ↗](https://itsnot.school/)
 
 ## 精选项目
