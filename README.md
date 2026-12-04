@@ -53,7 +53,7 @@
 
 ## GitHub 贡献记录
 
-[![2026 年截图，过去一年共 691 次贡献](assets/contributions.png)](https://github.com/Richology?tab=overview#js-contribution-activity)
+[![过去一年 GitHub 贡献图，每日更新](assets/contributions.svg)](https://github.com/Richology?tab=overview#js-contribution-activity)
 
 ## 交流
 
